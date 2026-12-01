@@ -35,7 +35,7 @@ Worked with global organizations including
 - Virtusa
 - Tech Mahindra
 - Scope International (M) Sdn Bhd
-- NYSE
+
 
 ---
 
