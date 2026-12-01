@@ -34,6 +34,8 @@ Worked with global organizations including
 - HCL
 - Virtusa
 - Tech Mahindra
+- Scope International (M) Sdn Bhd
+- Nielsen
 
 ---
 
