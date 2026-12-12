@@ -64,16 +64,21 @@ Q#
 - OpenAI
 - LangChain
 - LangGraph
+- LangSmith
 - HuggingFace
 - TensorFlow
 - PyTorch
 - Scikit-learn
 - MLflow
 - Kubeflow
-- RAG
+- Retrieval Augmented Generation (RAG)
 - MCP
 - Agentic AI
 - LLMOps
+- LLM
+- CrewAI
+- Vector Databases
+- FastAPI
 
 ---
 
